@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 Carlos Madrid
+#
+# SPDX-License-Identifier: MIT
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 8
+tab_width = 8
+end_of_line = lf
+trim_trailing_whitespace = true
+insert_final_newline = true
+max_line_length = 80
