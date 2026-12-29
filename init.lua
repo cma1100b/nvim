@@ -2,4 +2,4 @@
 --
 -- SPDX-License-Identifier: MIT
 
-print("Hello")
+print 'Hello'
