@@ -2,4 +2,6 @@
 --
 -- SPDX-License-Identifier: MIT
 
-print 'Hello'
+vim.loader.enable()
+
+require 'cma.options'
