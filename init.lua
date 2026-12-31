@@ -6,4 +6,5 @@ vim.loader.enable()
 
 require 'cma.options'
 require 'cma.keymaps'
+require 'cma.ui'
 require 'cma.editing'
